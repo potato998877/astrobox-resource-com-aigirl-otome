@@ -1,0 +1,56 @@
+{
+  "item": {
+    "id": "com.aigirl.otome",
+    "restype": "quick_app",
+    "name": "AI娘养成物语",
+    "description": "《AI 娘养成物语》是一款养成系小游戏。九位性格各异的 AI 少女住在你的腕上，喂食、聊天、玩小游戏涨好感，解锁专属形象和对白，抬腕就能见到她。",
+    "preview": [
+      "media/1.png",
+      "media/2.png",
+      "media/3.png"
+    ],
+    "icon": "media/图标.webp",
+    "cover": "media/AI娘养成物语 (3).webp",
+    "author": [
+      {
+        "name": "potato888",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "反馈与建议",
+      "url": "https://potato888.cn/feedback.html",
+      "icon": "envelope"
+    },
+    {
+      "title": "兑换码兑换密钥",
+      "url": "https://potato888.cn/aigirls/",
+      "icon": "package"
+    },
+    {
+      "title": "赞助者感谢页",
+      "url": "https://potato888.cn/aigirlsthanks/",
+      "icon": "globe"
+    }
+  ],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.0",
+      "file_name": "downloads/AI娘养成物语.rpk",
+      "versionCode": 1
+    },
+    "xmrw5xring": {
+      "version": "1.0",
+      "file_name": "downloads/AI娘养成物语.rpk",
+      "versionCode": 1
+    },
+    "xmrw6": {
+      "version": "1.0",
+      "file_name": "downloads/AI娘养成物语.rpk",
+      "versionCode": 1
+    }
+  },
+  "ext": {}
+}
