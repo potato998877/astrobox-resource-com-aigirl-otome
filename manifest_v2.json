@@ -38,17 +38,27 @@
   "downloads": {
     "xmrw5": {
       "version": "1.0",
-      "file_name": "downloads/AI娘养成物语.rpk",
+      "file_name": "downloads/AI娘养成物语rw5&6.rpk",
       "versionCode": 1
     },
     "xmrw5xring": {
       "version": "1.0",
-      "file_name": "downloads/AI娘养成物语.rpk",
+      "file_name": "downloads/AI娘养成物语rw5&6.rpk",
       "versionCode": 1
     },
     "xmrw6": {
       "version": "1.0",
-      "file_name": "downloads/AI娘养成物语.rpk",
+      "file_name": "downloads/AI娘养成物语rw5&6.rpk",
+      "versionCode": 1
+    },
+    "xmb10p": {
+      "version": "1.0",
+      "file_name": "downloads/AI娘养成物语9p&10p.rpk",
+      "versionCode": 1
+    },
+    "xmb9p": {
+      "version": "1.0",
+      "file_name": "downloads/AI娘养成物语9p&10p.rpk",
       "versionCode": 1
     }
   },
